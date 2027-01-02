@@ -9,6 +9,13 @@
 <meta name="theme-color" content="#07152b">
 <meta name="description" content="Rummy Bhukhara: two-deck card game. Play against computer or online with friends.">
 <script>if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js");</script>
+<script>(function(){var armed=true;
+function go(){if(!armed)return;armed=false;var d=document.documentElement;
+var lock=function(){try{screen.orientation.lock("landscape").catch(function(){})}catch(e){}};
+if(document.fullscreenElement||!d.requestFullscreen){lock();return}
+d.requestFullscreen({navigationUI:"hide"}).then(lock).catch(function(){armed=true})}
+addEventListener("click",go,true);
+document.addEventListener("visibilitychange",function(){if(!document.hidden)armed=true});})();</script>
 <meta name="claude:search" content="Rummy Bhukhara is a two-deck card game for one person against computer players, one on one or two against two. You draw, discard and build sets of seven same-rank cards, with 2s as jokers. It resembles rummy and canasta on a green table.">
 <style>main{visibility:hidden}html{background:#07152b}</style>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
